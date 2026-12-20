@@ -70,6 +70,7 @@ MEMORIES!!!
 <img width="645" height="1398" alt="IMG_6492" src="https://github.com/user-attachments/assets/99ae0270-6add-4e52-9a37-6c16baa5afbc" />
 <img width="607" height="390" alt="IMG_6497" src="https://github.com/user-attachments/assets/e303af4d-f72f-43df-8a64-88aadf742c49" />
 <img width="780" height="483" alt="IMG_7161" src="https://github.com/user-attachments/assets/075d0353-1105-4da0-aa66-470c47b0f59a" />
+<img width="535" height="485" alt="IMG_9064" src="https://github.com/user-attachments/assets/666ee342-88ef-46c9-9880-edae5f890e4a" /> > THE puppy siblings canon <3 ily u guys 
 
 
 
