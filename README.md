@@ -18,7 +18,7 @@ IDIOT Party members!!! /j
 ✦
 [Zip](https://github.com/AngelsCloverr)
 ✦
-[Kokoro](https://github.com/hopelesslydevoted)
+[Kokoro](https://github.com/jiraimizuki)
 ✦
 [yoku](https://github.com/Yokumallow)
 
